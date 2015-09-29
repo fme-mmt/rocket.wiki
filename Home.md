@@ -1,7 +1,9 @@
 Welcome to the rocket wiki!
 
-Ja fet? Investigar-ho
+* Més experiments a https://www.getdatajoy.com/project/55fbdb8be6dc591f7d92294b
 
-http://www.marcusbannerman.co.uk/PyChemEng/doc/documentation.html#FindingequilibriumGibbsfreeenergyminimisationEntropymaximizationetc
+* Ja fet? Investigar-ho:
 
-https://pythonhosted.org/thermopy/combustion.html#module-thermopy.combustion
+  -  http://www.marcusbannerman.co.uk/PyChemEng/doc/documentation.html#FindingequilibriumGibbsfreeenergyminimisationEntropymaximizationetc
+
+  - https://pythonhosted.org/thermopy/combustion.html#module-thermopy.combustion
