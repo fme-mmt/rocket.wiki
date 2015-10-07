@@ -4,6 +4,8 @@
 
 28/10/2015
 
+###A fer
+https://github.com/fme-mmt/rocket/wiki/A-fer
 
 ###Altres
 * Més experiments a https://www.getdatajoy.com/project/55fbdb8be6dc591f7d92294b
