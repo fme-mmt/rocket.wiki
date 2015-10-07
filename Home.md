@@ -1,5 +1,11 @@
-Welcome to the rocket wiki!
+# Rocket combustion
 
+### Midterm presentations
+
+28/10/2015
+
+
+###Altres
 * Més experiments a https://www.getdatajoy.com/project/55fbdb8be6dc591f7d92294b
 
 * Ja fet? Investigar-ho:
