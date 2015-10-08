@@ -1,5 +1,13 @@
 # Rocket combustion
 
+##Visita
+
+En Manel Soria em diu:
+
+>  Perfecte ! Dimecres vinent podria però a les 12, va be ?
+
+Ens va bé, no?
+
 ### Midterm presentations
 
 28/10/2015
