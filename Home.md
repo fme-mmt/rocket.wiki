@@ -2,11 +2,7 @@
 
 ##Visita
 
-En Manel Soria em diu:
-
->  Perfecte ! Dimecres vinent podria però a les 12, va be ?
-
-Ens va bé, no?
+Quedem 14/10 ~12:30 al TR14, despatx 319.
 
 ### Midterm presentations
 
