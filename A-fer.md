@@ -12,3 +12,6 @@
 
 He fet un nou commit (`0a7912182456d586f7ab7f6829ae9cab470126bf`) amb el `burcat.py` canviat. 
 Les instruccions d'instal·lació les trobareu al comentari d'aquest commit.
+
+### Dia 28/10
+* Comprovar que el nou càlcul `burcat.Mixture.go` per l'exemple 4 dóna el mateix valor d'energia de Gibbs que el `hsgmix`.
