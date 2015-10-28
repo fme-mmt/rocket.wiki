@@ -21,3 +21,7 @@ Les instruccions d'instal·lació les trobareu al comentari d'aquest commit.
 
 ### Dia 4/11
 **Midterm presentation**
+
+* Preguntar a MS perquè l'exemple 4 no està balançat.
+
+* S'ha de complir que la suma d'atoms de cada element s'ha de mantenir?
