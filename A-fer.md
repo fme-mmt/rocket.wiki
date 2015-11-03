@@ -23,5 +23,8 @@ Les instruccions d'instal·lació les trobareu al comentari d'aquest commit.
 **Midterm presentation**
 
 * Preguntar a MS perquè l'exemple 4 no està balançat.
+   - MS: No està clar que `H` sigui `H+`i `OH` sigui `OH-`. A la referència (quina?) surt això
+   
 
 * S'ha de complir que la suma d'atoms de cada element s'ha de mantenir?
+   - Si. La manera més clara de fer-ho és mantenir totes les variables `n` com positives i deixar el          sistema lineal d'equacions igualats al àtoms inicials.
