@@ -32,4 +32,6 @@ Les instruccions d'instal·lació les trobareu al comentari d'aquest commit.
 
 ## Dia 11/11
 * Provar amb sistema d'equacions no homogeni.
-   Veure http://stackoverflow.com/questions/11155721/positive-directional-derivative-for-linesearch
+   - Veure http://stackoverflow.com/questions/11155721/positive-directional-derivative-for-linesearch
+   - o mètode http://docs.scipy.org/doc/scipy-0.14.0/reference/generated/scipy.optimize.fmin_cobyla.html
+
