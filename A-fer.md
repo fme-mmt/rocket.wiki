@@ -27,4 +27,9 @@ Les instruccions d'instal·lació les trobareu al comentari d'aquest commit.
    
 
 * S'ha de complir que la suma d'atoms de cada element s'ha de mantenir?
-   - Si. La manera més clara de fer-ho és mantenir totes les variables `n` com positives i deixar el          sistema lineal d'equacions igualats al àtoms inicials.
+   - Si. La manera més clara de fer-ho és mantenir totes les variables `n` com positives i deixar el          sistema lineal d'equacions igualats al àtoms inicial.
+
+
+## Dia 11/11
+* Provar amb sistema d'equacions no homogeni.
+   Veure http://stackoverflow.com/questions/11155721/positive-directional-derivative-for-linesearch
