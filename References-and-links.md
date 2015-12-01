@@ -9,3 +9,6 @@ http://www.di.ens.fr/~aspremon/PDF/MVA/FunctionProblems.pdf
 http://pubchempy.readthedocs.org/en/latest/
 http://chempython.org
 https://ca.wikipedia.org/wiki/SMILES
+
+
+https://pint.readthedocs.org/en/0.6/
