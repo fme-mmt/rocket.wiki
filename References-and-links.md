@@ -12,3 +12,6 @@ https://ca.wikipedia.org/wiki/SMILES
 
 
 https://pint.readthedocs.org/en/0.6/
+
+
+Documentació en pdf que acompanya les taules **burcat**: http://garfield.chem.elte.hu/Burcat/Introduction.pdf
